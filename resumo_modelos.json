@@ -1,0 +1,72 @@
+{
+ "params_knn": {
+  "knn__n_neighbors": 13,
+  "knn__weights": "distance"
+ },
+ "params_arv": {
+  "max_depth": 13,
+  "min_samples_leaf": 1
+ },
+ "dif_sklearn": 4.996003610813204e-16,
+ "selecao_bayes": {
+  "idade + a/aglom": 0.6949573734808634,
+  "idade + a/aglom + cimento": 0.7057137674587339,
+  "idade + a/aglom + cimento + escória": 0.7393433702158535,
+  "idade + a/aglom + cimento + escória + SP": 0.7285779067658262,
+  "idade + a/aglom + cimento + escória + SP + cinza": 0.7204607291855615
+ },
+ "bayes_escolhido": "idade + a/aglom + cimento + escória",
+ "matrizes": {
+  "Bayes (manual)": [
+   [
+    26,
+    22,
+    1
+   ],
+   [
+    1,
+    100,
+    10
+   ],
+   [
+    0,
+    19,
+    69
+   ]
+  ],
+  "KNN": [
+   [
+    43,
+    6,
+    0
+   ],
+   [
+    1,
+    103,
+    7
+   ],
+   [
+    0,
+    14,
+    74
+   ]
+  ],
+  "Árvore de Decisão": [
+   [
+    45,
+    4,
+    0
+   ],
+   [
+    3,
+    97,
+    11
+   ],
+   [
+    0,
+    10,
+    78
+   ]
+  ]
+ }
+}
